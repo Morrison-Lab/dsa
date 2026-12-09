@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 15:18:15 (PST)
+Last modified: 2026-12-09 15:21:22 (PST)
 
 Planned content: three general strategies for designing algorithms and how to prove that each one works.
 
