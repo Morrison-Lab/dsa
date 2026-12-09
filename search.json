@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Data Structures and Algorithms",
     "section": "",
-    "text": "Data Structures and Algorithms starts where the discrete mathematics of CSCI 201 stops: abstract data types, their implementations, and the design and analysis of algorithms. They build on the Math for Computer Science notes (induction, loop invariants, recurrences and growth rates) and the Discrete Structures for Computing notes (graphs, trees and graph search). Complexity classes such as P and NP, and NP-completeness, are on the Computational Complexity for Data Science site, which these notes link to rather than repeat.\nThey serve WWU’s CSCI 145 (linear data structures), CSCI 305 and 405 (Data Structures and Algorithms I and II) and CSCI 511 (Analysis of Algorithms) at Western Washington University.\n\n\nEvery page is still a stub that lists its planned topics. The stub pages are:\n\nData structures:\n\nthe Stacks, queues and lists page\nthe Priority queues and heaps page\nthe Search trees page\nthe Hash tables page\n\nAlgorithms:\n\nthe Runtime analysis page\nthe Correctness proofs page\nthe Sorting page\nthe Divide and conquer page\nthe Graph algorithms page\nthe Greedy, dynamic programming and randomized algorithms page\n\n\nThe notes are available in multiple formats:\n\nHTML Website: Navigate using the navbar for easy access to all pages\nRevealJS Slides: Each page can generate a presentation format with -slides.html suffix\nPDF Handouts: Each page can generate a PDF handout with -handout.pdf suffix\nDOCX Documents: Each page can generate a Microsoft Word document with .docx extension",
+    "text": "Data Structures and Algorithms starts where the discrete mathematics of CSCI 201 stops: abstract data types, their implementations, and the design and analysis of algorithms. They build on the Math for Computer Science notes (induction, loop invariants, recurrences and growth rates) and the Discrete Structures for Computing notes (graphs, trees and graph search). Complexity classes such as P and NP, and NP-completeness, are on the Computational Complexity for Data Science site, which these notes link to rather than repeat.\nThey serve WWU’s CSCI 145 (linear data structures), CSCI 305 and 405 (Data Structures and Algorithms I and II) and CSCI 511 (Analysis of Algorithms) at Western Washington University.\n\n\nEvery page is still a stub that lists its planned topics. The stub pages are:\n\nData structures:\n\nthe Stacks, queues and lists page\nthe Priority queues and heaps page\nthe Search trees page\nthe Hash tables page\n\nAlgorithms:\n\nthe Runtime analysis page\nthe Correctness proofs page\nthe Sorting page\nthe Divide and conquer page\nthe Graph algorithms page\nthe Greedy, dynamic programming and randomized algorithms page\n\n\nThe notes are available in multiple formats:\n\nHTML Website: Navigate using the navbar for easy access to all pages\nRevealJS Slides: Each page can generate a presentation format with -slides.html suffix\nPDF Handouts: Each page can generate a PDF handout with -handout.pdf suffix\nDOCX Documents: Each page can generate a Microsoft Word document with .docx extension\n\n\n\n\nThe notes are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), and their code under the MIT License; the LICENSE.md file in the repository says which covers what.",
     "crumbs": [
       "Home"
     ]
@@ -20,11 +20,28 @@
     ]
   },
   {
+    "objectID": "index.html#license",
+    "href": "index.html#license",
+    "title": "Data Structures and Algorithms",
+    "section": "",
+    "text": "The notes are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), and their code under the MIT License; the LICENSE.md file in the repository says which covers what.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
     "objectID": "index-slides.html#scope",
     "href": "index-slides.html#scope",
     "title": "Data Structures and Algorithms",
     "section": "Scope",
     "text": "Scope"
+  },
+  {
+    "objectID": "index-slides.html#license",
+    "href": "index-slides.html#license",
+    "title": "Data Structures and Algorithms",
+    "section": "License",
+    "text": "License"
   },
   {
     "objectID": "chapters/search-trees.html",

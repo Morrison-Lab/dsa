@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 15:09:48 (PST)
+Last modified: 2026-12-09 15:18:15 (PST)
 
 Planned content: how to prove that an algorithm returns the right answer and that it stops.
 
