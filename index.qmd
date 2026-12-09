@@ -12,8 +12,8 @@ format:
 
 # Welcome {.unnumbered}
 
-*Data Structures and Algorithms* collects the data structures and algorithms that follow
-the discrete mathematics of CSCI 201.
+*Data Structures and Algorithms* starts where the discrete mathematics of CSCI 201 stops:
+abstract data types, their implementations, and the design and analysis of algorithms.
 They build on the
 [Math for Computer Science](https://morrison-lab.github.io/mcs/) notes
 (induction, loop invariants, recurrences and growth rates)
@@ -28,8 +28,8 @@ at [Western Washington University](https://www.wwu.edu/).
 
 ## Scope {.unnumbered}
 
-These notes are new, and every page is still a stub that lists what it will cover.
-The planned pages are:
+Every page is still a stub that lists its planned topics.
+The stub pages are:
 
 - **Data structures**:
   - the [Stacks, queues and lists](chapters/linear-structures.qmd) page

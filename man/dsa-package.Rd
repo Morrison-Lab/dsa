@@ -6,7 +6,7 @@
 \alias{dsa-package}
 \title{dsa: Data Structures and Algorithms}
 \description{
-A template for creating websites with Quarto. Includes support for multiple output formats including HTML, DOCX, RevealJS slides, and PDF handouts.
+Lecture notes on data structures and algorithms: stacks, queues, lists, trees, hash tables, sorting, divide and conquer, graph algorithms, and the analysis of running time and correctness. Includes support for multiple output formats including HTML, DOCX, RevealJS slides, and PDF handouts.
 }
 \seealso{
 Useful links:

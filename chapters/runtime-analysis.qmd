@@ -10,10 +10,10 @@ format:
     output-file: runtime-analysis.docx
 ---
 
-Planned content: how to count an algorithm's steps and state the count in asymptotic notation.
+Planned content:
+how to count an algorithm's steps and state the count in asymptotic notation.
 
-This page is a stub.
-It will cover:
+Topics to cover:
 
 - worst-case, best-case and average-case running time
 - counting the steps of loops and nested loops
@@ -21,7 +21,9 @@ It will cover:
 
 ## Background {.unnumbered}
 
-This page builds on:
+Background pages:
 
-- [Recurrences and growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html): running times are stated in big-O notation
-- [Asymptotic notation](https://morrison-lab.github.io/ccds/asymptotic-notation.html): the complexity notes use the same notation
+- [Recurrences and growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html):
+  running times are stated in big-O notation
+- [Asymptotic notation](https://morrison-lab.github.io/ccds/asymptotic-notation.html):
+  the complexity notes use the same notation

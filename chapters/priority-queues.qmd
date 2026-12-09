@@ -10,10 +10,10 @@ format:
     output-file: priority-queues.docx
 ---
 
-Planned content: the priority queue and its usual implementation, the binary heap.
+Planned content:
+the priority queue and its usual implementation, the binary heap.
 
-This page is a stub.
-It will cover:
+Topics to cover:
 
 - the priority queue abstract data type
 - binary heaps stored in arrays
@@ -21,6 +21,7 @@ It will cover:
 
 ## Background {.unnumbered}
 
-This page builds on:
+Background pages:
 
-- [Binary trees](https://morrison-lab.github.io/dsc/chapters/binary-trees.html): a heap is a complete binary tree
+- [Binary trees](https://morrison-lab.github.io/dsc/chapters/binary-trees.html):
+  a heap is a complete binary tree
