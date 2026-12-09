@@ -1,0 +1,29 @@
+---
+title: "Sorting"
+format:
+  html: default
+  revealjs:
+    output-file: sorting-slides.html
+  pdf:
+    output-file: sorting-handout.pdf
+  docx:
+    output-file: sorting.docx
+---
+
+Planned content:
+the standard sorting algorithms, their running times,
+and the lower bound on comparison sorting.
+
+Topics to cover:
+
+- insertion sort and selection sort
+- merge sort, quicksort and heapsort
+- the lower bound for comparison sorts
+- counting sort and radix sort
+
+## Background {.unnumbered}
+
+Background pages:
+
+- [Loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html):
+  the proofs that insertion and selection sort work are loop invariants

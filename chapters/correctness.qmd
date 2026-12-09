@@ -1,0 +1,29 @@
+---
+title: "Correctness proofs"
+format:
+  html: default
+  revealjs:
+    output-file: correctness-slides.html
+  pdf:
+    output-file: correctness-handout.pdf
+  docx:
+    output-file: correctness.docx
+---
+
+Planned content:
+how to prove that an algorithm returns the right answer and that it stops.
+
+Topics to cover:
+
+- loop invariants for iterative algorithms
+- induction for recursive algorithms
+- termination arguments
+
+## Background {.unnumbered}
+
+Background pages:
+
+- [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html):
+  correctness proofs of recursive algorithms are induction proofs
+- [Loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html):
+  correctness proofs of loops use loop invariants
