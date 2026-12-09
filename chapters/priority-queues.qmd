@@ -10,7 +10,7 @@ format:
     output-file: priority-queues.docx
 ---
 
-This page covers the priority queue and its usual implementation, the binary heap.
+Planned content: the priority queue and its usual implementation, the binary heap.
 
 This page is a stub.
 It will cover:

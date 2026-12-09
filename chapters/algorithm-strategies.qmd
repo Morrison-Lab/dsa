@@ -10,7 +10,7 @@ format:
     output-file: algorithm-strategies.docx
 ---
 
-This page covers three general strategies for designing algorithms and how to prove that each one works.
+Planned content: three general strategies for designing algorithms and how to prove that each one works.
 
 This page is a stub.
 It will cover:

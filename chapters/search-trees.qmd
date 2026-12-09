@@ -10,7 +10,7 @@ format:
     output-file: search-trees.docx
 ---
 
-This page covers trees that store ordered keys so that search, insertion and deletion take time proportional to the tree's height.
+Planned content: trees that store ordered keys so that search, insertion and deletion take time proportional to the tree's height.
 
 This page is a stub.
 It will cover:

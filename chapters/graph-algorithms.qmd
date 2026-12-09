@@ -10,7 +10,7 @@ format:
     output-file: graph-algorithms.docx
 ---
 
-This page covers algorithms on weighted graphs: shortest paths, minimum spanning trees and network flows.
+Planned content: algorithms on weighted graphs: shortest paths, minimum spanning trees and network flows.
 
 This page is a stub.
 It will cover:

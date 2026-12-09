@@ -10,7 +10,7 @@ format:
     output-file: divide-and-conquer.docx
 ---
 
-This page covers algorithms that solve a problem by splitting it, solving the parts recursively and combining the results, and how to solve the recurrences for their running times.
+Planned content: algorithms that solve a problem by splitting it, solving the parts recursively and combining the results, and how to solve the recurrences for their running times.
 
 This page is a stub.
 It will cover:

@@ -10,7 +10,7 @@ format:
     output-file: runtime-analysis.docx
 ---
 
-This page covers how to count an algorithm's steps and state the count in asymptotic notation.
+Planned content: how to count an algorithm's steps and state the count in asymptotic notation.
 
 This page is a stub.
 It will cover:

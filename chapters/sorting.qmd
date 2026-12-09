@@ -10,7 +10,7 @@ format:
     output-file: sorting.docx
 ---
 
-This page covers the standard sorting algorithms, their running times, and the lower bound on comparison sorting.
+Planned content: the standard sorting algorithms, their running times, and the lower bound on comparison sorting.
 
 This page is a stub.
 It will cover:

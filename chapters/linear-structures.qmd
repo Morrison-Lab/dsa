@@ -10,7 +10,7 @@ format:
     output-file: linear-structures.docx
 ---
 
-This page covers the linear data structures: each one as an abstract data type, its operations, and what each operation costs in an array or a linked implementation.
+Planned content: the linear data structures: each one as an abstract data type, its operations, and what each operation costs in an array or a linked implementation.
 
 This page is a stub.
 It will cover:

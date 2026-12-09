@@ -10,7 +10,7 @@ format:
     output-file: hash-tables.docx
 ---
 
-This page covers the hash table, which stores a finite function from keys to values with constant expected time per operation.
+Planned content: the hash table, which stores a finite function from keys to values with constant expected time per operation.
 
 This page is a stub.
 It will cover:
