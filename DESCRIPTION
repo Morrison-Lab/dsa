@@ -1,16 +1,17 @@
-Package: qwt
-Title: Quarto Website Template
+Package: dsa
+Title: Data Structures and Algorithms
 Version: 0.1.0
 Authors@R: 
-    person("Your Name", email = "your.email@example.com", role = c("aut", "cre"))
-Description: A template for creating websites with Quarto. Includes support for
-    multiple output formats including HTML, DOCX, RevealJS slides, and PDF handouts.
+    person("Ezra", "Morrison", email = "d.ezra.morrison@gmail.com", role = c("aut", "cre"))
+Description: Lecture notes on data structures and algorithms: stacks, queues, lists, trees, hash tables, sorting, divide and conquer, graph algorithms, and the analysis of running time and correctness.
+    Includes support for multiple output formats including HTML, DOCX,
+    RevealJS slides, and PDF handouts.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
-URL: https://github.com/Morrison-Lab/qwt
-BugReports: https://github.com/Morrison-Lab/qwt/issues
+URL: https://github.com/Morrison-Lab/dsa
+BugReports: https://github.com/Morrison-Lab/dsa/issues
 Depends: 
     R (>= 4.1.0)
 Suggests:

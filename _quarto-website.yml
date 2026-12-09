@@ -23,9 +23,9 @@ project:
     - "!latex-macros/"
 
 website:
-  title: "Quarto Website Template"
-  site-url: https://morrison-lab.github.io/qwt/
-  description: "A template for creating websites with Quarto"
+  title: "Data Structures and Algorithms"
+  site-url: https://morrison-lab.github.io/dsa/
+  description: "Lecture notes on data structures and algorithms: stacks, queues, lists, trees, hash tables, sorting, divide and conquer, graph algorithms, and the analysis of running time and correctness."
   # https://quarto.org/docs/websites/website-llms.html --- use `llms-txt:`, not `llms:` (schema error)
   llms-txt: true
   page-footer:
@@ -40,23 +40,39 @@ website:
   # Ctrl/Cmd-F (find in page) and Ctrl/Cmd-S (save). Keep only "/".
   search:
     keyboard-shortcut: ["/"]
-  repo-url: https://github.com/Morrison-Lab/qwt
+  repo-url: https://github.com/Morrison-Lab/dsa
   repo-actions: [edit, issue, source]
   navbar:
     left:
       - text: "Home"
         href: index.qmd
-      - text: "Chapters"
+      - text: "Data structures"
         menu:
-          - text: "Chapter 1: Introduction"
-            href: chapters/chapter1.qmd
-          - text: "Chapter 2: Advanced Topics"
-            href: chapters/chapter2.qmd
-          - text: "Theorem Examples"
-            href: chapters/theorem-examples.qmd
+          - text: "Stacks, queues and lists"
+            href: chapters/linear-structures.qmd
+          - text: "Priority queues and heaps"
+            href: chapters/priority-queues.qmd
+          - text: "Search trees"
+            href: chapters/search-trees.qmd
+          - text: "Hash tables"
+            href: chapters/hash-tables.qmd
+      - text: "Algorithms"
+        menu:
+          - text: "Runtime analysis"
+            href: chapters/runtime-analysis.qmd
+          - text: "Correctness proofs"
+            href: chapters/correctness.qmd
+          - text: "Sorting"
+            href: chapters/sorting.qmd
+          - text: "Divide and conquer"
+            href: chapters/divide-and-conquer.qmd
+          - text: "Graph algorithms"
+            href: chapters/graph-algorithms.qmd
+          - text: "Greedy, dynamic programming and randomized algorithms"
+            href: chapters/algorithm-strategies.qmd
     right:
       - icon: github
-        href: https://github.com/Morrison-Lab/qwt
+        href: https://github.com/Morrison-Lab/dsa
         aria-label: GitHub
 
   # The sidebar sets the previous/next page links, so keep it in the same
@@ -75,11 +91,20 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
-      - section: "Chapters"
+      - section: "Data structures"
         contents:
-          - chapters/chapter1.qmd
-          - chapters/chapter2.qmd
-          - chapters/theorem-examples.qmd
+          - chapters/linear-structures.qmd
+          - chapters/priority-queues.qmd
+          - chapters/search-trees.qmd
+          - chapters/hash-tables.qmd
+      - section: "Algorithms"
+        contents:
+          - chapters/runtime-analysis.qmd
+          - chapters/correctness.qmd
+          - chapters/sorting.qmd
+          - chapters/divide-and-conquer.qmd
+          - chapters/graph-algorithms.qmd
+          - chapters/algorithm-strategies.qmd
 
 callouty-theorem:
   thm:
