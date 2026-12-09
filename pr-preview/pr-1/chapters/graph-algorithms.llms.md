@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-09 13:52:27 (PST)
+Last modified: 2026-12-09 13:58:02 (PST)
 
 Planned content: algorithms on weighted graphs: shortest paths, minimum spanning trees and network flows.
 
-This page is a stub. It will cover:
+Topics to cover:
 
 - Dijkstra’s and the Bellman-Ford shortest-path algorithms
 - Prim’s and Kruskal’s minimum-spanning-tree algorithms
@@ -16,7 +16,7 @@ This page is a stub. It will cover:
 
 ## Background
 
-This page builds on:
+Background pages:
 
 - [Graph search](https://morrison-lab.github.io/dsc/chapters/graph-search.html): shortest-path algorithms extend breadth-first search
 - [Spanning trees](https://morrison-lab.github.io/dsc/chapters/spanning-trees.html): a minimum spanning tree is a spanning tree of least weight

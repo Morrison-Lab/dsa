@@ -4,17 +4,17 @@ Code
 
 Published
 
-Last modified: 2026-12-09 13:52:27 (PST)
+Last modified: 2026-12-09 13:58:02 (PST)
 
 # Welcome
 
-*Data Structures and Algorithms* collects the data structures and algorithms that follow the discrete mathematics of CSCI 201. They build on the [Math for Computer Science](https://morrison-lab.github.io/mcs/) notes (induction, loop invariants, recurrences and growth rates) and the [Discrete Structures for Computing](https://morrison-lab.github.io/dsc/) notes (graphs, trees and graph search). Complexity classes such as P and NP, and NP-completeness, are on the [Computational Complexity for Data Science](https://morrison-lab.github.io/ccds/) site, which these notes link to rather than repeat.
+*Data Structures and Algorithms* starts where the discrete mathematics of CSCI 201 stops: abstract data types, their implementations, and the design and analysis of algorithms. They build on the [Math for Computer Science](https://morrison-lab.github.io/mcs/) notes (induction, loop invariants, recurrences and growth rates) and the [Discrete Structures for Computing](https://morrison-lab.github.io/dsc/) notes (graphs, trees and graph search). Complexity classes such as P and NP, and NP-completeness, are on the [Computational Complexity for Data Science](https://morrison-lab.github.io/ccds/) site, which these notes link to rather than repeat.
 
 They serve WWU’s CSCI 145 (linear data structures), CSCI 305 and 405 (Data Structures and Algorithms I and II) and CSCI 511 (Analysis of Algorithms) at [Western Washington University](https://www.wwu.edu/).
 
 ## Scope
 
-These notes are new, and every page is still a stub that lists what it will cover. The planned pages are:
+Every page is still a stub that lists its planned topics. The stub pages are:
 
 - **Data structures**:
   - the [Stacks, queues and lists](chapters/linear-structures.llms.md) page

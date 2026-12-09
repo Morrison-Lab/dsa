@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-09 13:52:27 (PST)
+Last modified: 2026-12-09 13:58:02 (PST)
 
 Planned content: the priority queue and its usual implementation, the binary heap.
 
-This page is a stub. It will cover:
+Topics to cover:
 
 - the priority queue abstract data type
 - binary heaps stored in arrays
@@ -16,7 +16,7 @@ This page is a stub. It will cover:
 
 ## Background
 
-This page builds on:
+Background pages:
 
 - [Binary trees](https://morrison-lab.github.io/dsc/chapters/binary-trees.html): a heap is a complete binary tree
 
