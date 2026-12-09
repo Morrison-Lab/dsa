@@ -32,17 +32,17 @@ These notes are new, and every page is still a stub that lists what it will cove
 The planned pages are:
 
 - **Data structures**:
-  - [Stacks, queues and lists](chapters/linear-structures.qmd)
-  - [Priority queues and heaps](chapters/priority-queues.qmd)
-  - [Search trees](chapters/search-trees.qmd)
-  - [Hash tables](chapters/hash-tables.qmd)
+  - the [Stacks, queues and lists](chapters/linear-structures.qmd) page
+  - the [Priority queues and heaps](chapters/priority-queues.qmd) page
+  - the [Search trees](chapters/search-trees.qmd) page
+  - the [Hash tables](chapters/hash-tables.qmd) page
 - **Algorithms**:
-  - [Runtime analysis](chapters/runtime-analysis.qmd)
-  - [Correctness proofs](chapters/correctness.qmd)
-  - [Sorting](chapters/sorting.qmd)
-  - [Divide and conquer](chapters/divide-and-conquer.qmd)
-  - [Graph algorithms](chapters/graph-algorithms.qmd)
-  - [Greedy, dynamic programming and randomized algorithms](chapters/algorithm-strategies.qmd)
+  - the [Runtime analysis](chapters/runtime-analysis.qmd) page
+  - the [Correctness proofs](chapters/correctness.qmd) page
+  - the [Sorting](chapters/sorting.qmd) page
+  - the [Divide and conquer](chapters/divide-and-conquer.qmd) page
+  - the [Graph algorithms](chapters/graph-algorithms.qmd) page
+  - the [Greedy, dynamic programming and randomized algorithms](chapters/algorithm-strategies.qmd) page
 
 The notes are available in multiple formats:
 
