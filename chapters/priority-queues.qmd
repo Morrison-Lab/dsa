@@ -1,0 +1,27 @@
+---
+title: "Priority queues and heaps"
+format:
+  html: default
+  revealjs:
+    output-file: priority-queues-slides.html
+  pdf:
+    output-file: priority-queues-handout.pdf
+  docx:
+    output-file: priority-queues.docx
+---
+
+Planned content:
+the priority queue and its usual implementation, the binary heap.
+
+Topics to cover:
+
+- the priority queue abstract data type
+- binary heaps stored in arrays
+- building a heap in linear time
+
+## Background {.unnumbered}
+
+Background pages:
+
+- [Binary trees](https://morrison-lab.github.io/dsc/chapters/binary-trees.html):
+  a heap is a complete binary tree
