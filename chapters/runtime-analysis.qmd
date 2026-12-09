@@ -1,0 +1,27 @@
+---
+title: "Runtime analysis"
+format:
+  html: default
+  revealjs:
+    output-file: runtime-analysis-slides.html
+  pdf:
+    output-file: runtime-analysis-handout.pdf
+  docx:
+    output-file: runtime-analysis.docx
+---
+
+This page covers how to count an algorithm's steps and state the count in asymptotic notation.
+
+This page is a stub.
+It will cover:
+
+- worst-case, best-case and average-case running time
+- counting the steps of loops and nested loops
+- amortized analysis
+
+## Background {.unnumbered}
+
+This page builds on:
+
+- [Recurrences and growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html): running times are stated in big-O notation
+- [Asymptotic notation](https://morrison-lab.github.io/ccds/asymptotic-notation.html): the complexity notes use the same notation

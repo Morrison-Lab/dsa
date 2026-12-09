@@ -1,0 +1,27 @@
+---
+title: "Search trees"
+format:
+  html: default
+  revealjs:
+    output-file: search-trees-slides.html
+  pdf:
+    output-file: search-trees-handout.pdf
+  docx:
+    output-file: search-trees.docx
+---
+
+This page covers trees that store ordered keys so that search, insertion and deletion take time proportional to the tree's height.
+
+This page is a stub.
+It will cover:
+
+- binary search trees
+- balanced search trees, such as AVL and red-black trees
+- B-trees
+
+## Background {.unnumbered}
+
+This page builds on:
+
+- [Trees](https://morrison-lab.github.io/dsc/chapters/trees.html): search trees are rooted trees
+- [Binary trees](https://morrison-lab.github.io/dsc/chapters/binary-trees.html): a binary search tree is a binary tree with ordered keys
