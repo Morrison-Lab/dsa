@@ -1,0 +1,356 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Data Structures and Algorithms",
+    "section": "",
+    "text": "Data Structures and Algorithms starts where the discrete mathematics of CSCI 201 stops: abstract data types, their implementations, and the design and analysis of algorithms. They build on the Math for Computer Science notes (induction, loop invariants, recurrences and growth rates) and the Discrete Structures for Computing notes (graphs, trees and graph search). Complexity classes such as P and NP, and NP-completeness, are on the Computational Complexity for Data Science site, which these notes link to rather than repeat.\nThey serve WWU’s CSCI 145 (linear data structures), CSCI 305 and 405 (Data Structures and Algorithms I and II) and CSCI 511 (Analysis of Algorithms) at Western Washington University.\n\n\nEvery page is still a stub that lists its planned topics. The stub pages are:\n\nData structures:\n\nthe Stacks, queues and lists page\nthe Priority queues and heaps page\nthe Search trees page\nthe Hash tables page\n\nAlgorithms:\n\nthe Runtime analysis page\nthe Correctness proofs page\nthe Sorting page\nthe Divide and conquer page\nthe Graph algorithms page\nthe Greedy, dynamic programming and randomized algorithms page\n\n\nThe notes are available in multiple formats:\n\nHTML Website: Navigate using the navbar for easy access to all pages\nRevealJS Slides: Each page can generate a presentation format with -slides.html suffix\nPDF Handouts: Each page can generate a PDF handout with -handout.pdf suffix\nDOCX Documents: Each page can generate a Microsoft Word document with .docx extension\n\n\n\n\nThe notes are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), and their code under the MIT License; the LICENSE.md file in the repository says which covers what.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#scope",
+    "href": "index.html#scope",
+    "title": "Data Structures and Algorithms",
+    "section": "",
+    "text": "Every page is still a stub that lists its planned topics. The stub pages are:\n\nData structures:\n\nthe Stacks, queues and lists page\nthe Priority queues and heaps page\nthe Search trees page\nthe Hash tables page\n\nAlgorithms:\n\nthe Runtime analysis page\nthe Correctness proofs page\nthe Sorting page\nthe Divide and conquer page\nthe Graph algorithms page\nthe Greedy, dynamic programming and randomized algorithms page\n\n\nThe notes are available in multiple formats:\n\nHTML Website: Navigate using the navbar for easy access to all pages\nRevealJS Slides: Each page can generate a presentation format with -slides.html suffix\nPDF Handouts: Each page can generate a PDF handout with -handout.pdf suffix\nDOCX Documents: Each page can generate a Microsoft Word document with .docx extension",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#license",
+    "href": "index.html#license",
+    "title": "Data Structures and Algorithms",
+    "section": "",
+    "text": "The notes are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), and their code under the MIT License; the LICENSE.md file in the repository says which covers what.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index-slides.html#scope",
+    "href": "index-slides.html#scope",
+    "title": "Data Structures and Algorithms",
+    "section": "Scope",
+    "text": "Scope"
+  },
+  {
+    "objectID": "index-slides.html#license",
+    "href": "index-slides.html#license",
+    "title": "Data Structures and Algorithms",
+    "section": "License",
+    "text": "License"
+  },
+  {
+    "objectID": "chapters/search-trees.html",
+    "href": "chapters/search-trees.html",
+    "title": "Search trees",
+    "section": "",
+    "text": "Planned content: trees that store ordered keys so that search, insertion and deletion take time proportional to the tree’s height.\nTopics to cover:",
+    "crumbs": [
+      "Home",
+      "Data structures",
+      "Search trees"
+    ]
+  },
+  {
+    "objectID": "chapters/search-trees.html#background",
+    "href": "chapters/search-trees.html#background",
+    "title": "Search trees",
+    "section": "Background",
+    "text": "Background\nBackground pages:\n\nTrees: search trees are rooted trees\nBinary trees: a binary search tree is a binary tree with ordered keys",
+    "crumbs": [
+      "Home",
+      "Data structures",
+      "Search trees"
+    ]
+  },
+  {
+    "objectID": "chapters/search-trees-slides.html#background",
+    "href": "chapters/search-trees-slides.html#background",
+    "title": "Search trees",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/priority-queues.html",
+    "href": "chapters/priority-queues.html",
+    "title": "Priority queues and heaps",
+    "section": "",
+    "text": "Planned content: the priority queue and its usual implementation, the binary heap.\nTopics to cover:",
+    "crumbs": [
+      "Home",
+      "Data structures",
+      "Priority queues and heaps"
+    ]
+  },
+  {
+    "objectID": "chapters/priority-queues.html#background",
+    "href": "chapters/priority-queues.html#background",
+    "title": "Priority queues and heaps",
+    "section": "Background",
+    "text": "Background\nBackground pages:\n\nBinary trees: a heap is a complete binary tree",
+    "crumbs": [
+      "Home",
+      "Data structures",
+      "Priority queues and heaps"
+    ]
+  },
+  {
+    "objectID": "chapters/priority-queues-slides.html#background",
+    "href": "chapters/priority-queues-slides.html#background",
+    "title": "Priority queues and heaps",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/hash-tables.html",
+    "href": "chapters/hash-tables.html",
+    "title": "Hash tables",
+    "section": "",
+    "text": "Planned content: the hash table, which stores a finite function from keys to values with constant expected time per operation.\nTopics to cover:",
+    "crumbs": [
+      "Home",
+      "Data structures",
+      "Hash tables"
+    ]
+  },
+  {
+    "objectID": "chapters/hash-tables.html#background",
+    "href": "chapters/hash-tables.html#background",
+    "title": "Hash tables",
+    "section": "Background",
+    "text": "Background\nBackground pages:\n\nSets: a hash table stores a set of keys\nFunctions: a hash table stores a function from keys to values",
+    "crumbs": [
+      "Home",
+      "Data structures",
+      "Hash tables"
+    ]
+  },
+  {
+    "objectID": "chapters/hash-tables-slides.html#background",
+    "href": "chapters/hash-tables-slides.html#background",
+    "title": "Hash tables",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/divide-and-conquer.html",
+    "href": "chapters/divide-and-conquer.html",
+    "title": "Divide and conquer",
+    "section": "",
+    "text": "Planned content: algorithms that solve a problem by splitting it, solving the parts recursively and combining the results, and how to solve the recurrences for their running times.\nTopics to cover:",
+    "crumbs": [
+      "Home",
+      "Algorithms",
+      "Divide and conquer"
+    ]
+  },
+  {
+    "objectID": "chapters/divide-and-conquer.html#background",
+    "href": "chapters/divide-and-conquer.html#background",
+    "title": "Divide and conquer",
+    "section": "Background",
+    "text": "Background\nBackground pages:\n\nRecursion: a divide-and-conquer algorithm calls itself on smaller parts\nRecurrence relations: its running time is a recurrence",
+    "crumbs": [
+      "Home",
+      "Algorithms",
+      "Divide and conquer"
+    ]
+  },
+  {
+    "objectID": "chapters/divide-and-conquer-slides.html#background",
+    "href": "chapters/divide-and-conquer-slides.html#background",
+    "title": "Divide and conquer",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/algorithm-strategies.html",
+    "href": "chapters/algorithm-strategies.html",
+    "title": "Greedy, dynamic programming and randomized algorithms",
+    "section": "",
+    "text": "Planned content: three general strategies for designing algorithms and how to prove that each one works.\nTopics to cover:",
+    "crumbs": [
+      "Home",
+      "Algorithms",
+      "Greedy, dynamic programming and randomized algorithms"
+    ]
+  },
+  {
+    "objectID": "chapters/algorithm-strategies.html#background",
+    "href": "chapters/algorithm-strategies.html#background",
+    "title": "Greedy, dynamic programming and randomized algorithms",
+    "section": "Background",
+    "text": "Background\nBackground pages:\n\nRecurrence relations: dynamic programming evaluates a recurrence bottom-up\nReductions and NP-completeness: for NP-complete problems no efficient exact algorithm is known",
+    "crumbs": [
+      "Home",
+      "Algorithms",
+      "Greedy, dynamic programming and randomized algorithms"
+    ]
+  },
+  {
+    "objectID": "chapters/algorithm-strategies-slides.html#background",
+    "href": "chapters/algorithm-strategies-slides.html#background",
+    "title": "Greedy, dynamic programming and randomized algorithms",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/correctness-slides.html#background",
+    "href": "chapters/correctness-slides.html#background",
+    "title": "Correctness proofs",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/correctness.html",
+    "href": "chapters/correctness.html",
+    "title": "Correctness proofs",
+    "section": "",
+    "text": "Planned content: how to prove that an algorithm returns the right answer and that it stops.\nTopics to cover:",
+    "crumbs": [
+      "Home",
+      "Algorithms",
+      "Correctness proofs"
+    ]
+  },
+  {
+    "objectID": "chapters/correctness.html#background",
+    "href": "chapters/correctness.html#background",
+    "title": "Correctness proofs",
+    "section": "Background",
+    "text": "Background\nBackground pages:\n\nInduction: correctness proofs of recursive algorithms are induction proofs\nLoop invariants: correctness proofs of loops use loop invariants",
+    "crumbs": [
+      "Home",
+      "Algorithms",
+      "Correctness proofs"
+    ]
+  },
+  {
+    "objectID": "chapters/graph-algorithms-slides.html#background",
+    "href": "chapters/graph-algorithms-slides.html#background",
+    "title": "Graph algorithms",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/graph-algorithms.html",
+    "href": "chapters/graph-algorithms.html",
+    "title": "Graph algorithms",
+    "section": "",
+    "text": "Planned content: algorithms on weighted graphs: shortest paths, minimum spanning trees and network flows.\nTopics to cover:",
+    "crumbs": [
+      "Home",
+      "Algorithms",
+      "Graph algorithms"
+    ]
+  },
+  {
+    "objectID": "chapters/graph-algorithms.html#background",
+    "href": "chapters/graph-algorithms.html#background",
+    "title": "Graph algorithms",
+    "section": "Background",
+    "text": "Background\nBackground pages:\n\nGraph search: shortest-path algorithms extend breadth-first search\nSpanning trees: a minimum spanning tree is a spanning tree of least weight",
+    "crumbs": [
+      "Home",
+      "Algorithms",
+      "Graph algorithms"
+    ]
+  },
+  {
+    "objectID": "chapters/linear-structures-slides.html#background",
+    "href": "chapters/linear-structures-slides.html#background",
+    "title": "Stacks, queues and lists",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/linear-structures.html",
+    "href": "chapters/linear-structures.html",
+    "title": "Stacks, queues and lists",
+    "section": "",
+    "text": "Planned content: the linear data structures: each one as an abstract data type, its operations, and what each operation costs in an array or a linked implementation.\nTopics to cover:",
+    "crumbs": [
+      "Home",
+      "Data structures",
+      "Stacks, queues and lists"
+    ]
+  },
+  {
+    "objectID": "chapters/linear-structures.html#background",
+    "href": "chapters/linear-structures.html#background",
+    "title": "Stacks, queues and lists",
+    "section": "Background",
+    "text": "Background\nBackground pages:\n\nFunctions: an abstract data type is specified by functions on its values\nFunctional programming in Racket: Racket’s lists are linked lists",
+    "crumbs": [
+      "Home",
+      "Data structures",
+      "Stacks, queues and lists"
+    ]
+  },
+  {
+    "objectID": "chapters/runtime-analysis-slides.html#background",
+    "href": "chapters/runtime-analysis-slides.html#background",
+    "title": "Runtime analysis",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/runtime-analysis.html",
+    "href": "chapters/runtime-analysis.html",
+    "title": "Runtime analysis",
+    "section": "",
+    "text": "Planned content: how to count an algorithm’s steps and state the count in asymptotic notation.\nTopics to cover:",
+    "crumbs": [
+      "Home",
+      "Algorithms",
+      "Runtime analysis"
+    ]
+  },
+  {
+    "objectID": "chapters/runtime-analysis.html#background",
+    "href": "chapters/runtime-analysis.html#background",
+    "title": "Runtime analysis",
+    "section": "Background",
+    "text": "Background\nBackground pages:\n\nRecurrences and growth rates: running times are stated in big-O notation\nAsymptotic notation: the complexity notes use the same notation",
+    "crumbs": [
+      "Home",
+      "Algorithms",
+      "Runtime analysis"
+    ]
+  },
+  {
+    "objectID": "chapters/sorting-slides.html#background",
+    "href": "chapters/sorting-slides.html#background",
+    "title": "Sorting",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/sorting.html",
+    "href": "chapters/sorting.html",
+    "title": "Sorting",
+    "section": "",
+    "text": "Planned content: the standard sorting algorithms, their running times, and the lower bound on comparison sorting.\nTopics to cover:",
+    "crumbs": [
+      "Home",
+      "Algorithms",
+      "Sorting"
+    ]
+  },
+  {
+    "objectID": "chapters/sorting.html#background",
+    "href": "chapters/sorting.html#background",
+    "title": "Sorting",
+    "section": "Background",
+    "text": "Background\nBackground pages:\n\nLoop invariants: the proofs that insertion and selection sort work are loop invariants",
+    "crumbs": [
+      "Home",
+      "Algorithms",
+      "Sorting"
+    ]
+  }
+]
