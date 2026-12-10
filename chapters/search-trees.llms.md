@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 18:31:16 (PST)
+Last modified: 2026-12-09 18:42:52 (PST)
 
 Planned content: trees that store ordered keys so that search, insertion and deletion take time proportional to the tree’s height.
 
