@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 16:59:00 (PST)
+Last modified: 2026-12-09 17:09:51 (PST)
 
 Planned content: the linear data structures: each one as an abstract data type, its operations, and what each operation costs in an array or a linked implementation.
 
