@@ -20,7 +20,7 @@ They build on the
 and the [Discrete Structures for Computing](https://morrison-lab.github.io/dsc/) notes
 (graphs, trees and graph search).
 Complexity classes such as P and NP, and NP-completeness, are on the
-[Computational Complexity for Data Science](https://morrison-lab.github.io/ccds/) site,
+[Algorithmic Computability and Complexity](https://morrison-lab.github.io/acc/) site,
 which these notes link to rather than repeat.
 
 They serve WWU's CSCI 145 (linear data structures), CSCI 305 and 405 (Data Structures and Algorithms I and II) and CSCI 511 (Analysis of Algorithms)

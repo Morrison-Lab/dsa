@@ -7,7 +7,7 @@ Project guidance for Claude Code (CLI, IDE, and the GitHub Action). The same con
 `dsa` holds the lecture notes *Data Structures and Algorithms* as a [Quarto](https://quarto.org/) website, for WWU's CSCI 145 (linear data structures), CSCI 305 and 405 (Data Structures and Algorithms I and II) and CSCI 511 (Analysis of Algorithms).
 It was created from the `qwt` template on 2026-12-09.
 Definitions taught in CSCI 201 live in [`Morrison-Lab/mcs`](https://github.com/Morrison-Lab/mcs) and [`Morrison-Lab/dsc`](https://github.com/Morrison-Lab/dsc),
-and complexity theory in [`Morrison-Lab/ccds`](https://github.com/Morrison-Lab/ccds); link to those pages rather than repeat them.
+and complexity theory in [`Morrison-Lab/acc`](https://github.com/Morrison-Lab/acc); link to those pages rather than repeat them.
 
 Authoritative style guides:
 

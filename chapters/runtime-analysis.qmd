@@ -25,5 +25,5 @@ Background pages:
 
 - [Recurrences and growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html):
   running times are stated in big-O notation
-- [Asymptotic notation](https://morrison-lab.github.io/ccds/asymptotic-notation.html):
+- [Asymptotic notation](https://morrison-lab.github.io/acc/asymptotic-notation.html):
   the complexity notes use the same notation
