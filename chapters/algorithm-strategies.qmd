@@ -25,5 +25,5 @@ Background pages:
 
 - [Recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations):
   dynamic programming evaluates a recurrence bottom-up
-- [Reductions and NP-completeness](https://morrison-lab.github.io/ccds/reductions.html):
+- [Reductions and NP-completeness](https://morrison-lab.github.io/acc/reductions.html):
   for NP-complete problems no efficient exact algorithm is known
