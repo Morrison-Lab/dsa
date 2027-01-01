@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-31 19:03:58 (PST)
+Last modified: 2027-01-01 02:29:52 (PST)
 
 Planned content: how to count an algorithm’s steps and state the count in asymptotic notation.
 
