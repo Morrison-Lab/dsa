@@ -1,0 +1,17 @@
+# Data Structures and Algorithms
+
+> Lecture notes on data structures and algorithms: stacks, queues, lists, trees, hash tables, sorting, divide and conquer, graph algorithms, and the analysis of running time and correctness.
+
+## Pages
+
+- [Data Structures and Algorithms](https://morrison-lab.github.io/dsa/index.llms.md)
+- [Search trees](https://morrison-lab.github.io/dsa/chapters/search-trees.llms.md)
+- [Priority queues and heaps](https://morrison-lab.github.io/dsa/chapters/priority-queues.llms.md)
+- [Hash tables](https://morrison-lab.github.io/dsa/chapters/hash-tables.llms.md)
+- [Divide and conquer](https://morrison-lab.github.io/dsa/chapters/divide-and-conquer.llms.md)
+- [Greedy, dynamic programming and randomized algorithms](https://morrison-lab.github.io/dsa/chapters/algorithm-strategies.llms.md)
+- [Correctness proofs](https://morrison-lab.github.io/dsa/chapters/correctness.llms.md)
+- [Graph algorithms](https://morrison-lab.github.io/dsa/chapters/graph-algorithms.llms.md)
+- [Stacks, queues and lists](https://morrison-lab.github.io/dsa/chapters/linear-structures.llms.md)
+- [Runtime analysis](https://morrison-lab.github.io/dsa/chapters/runtime-analysis.llms.md)
+- [Sorting](https://morrison-lab.github.io/dsa/chapters/sorting.llms.md)
